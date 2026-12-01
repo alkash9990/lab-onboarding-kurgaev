@@ -67,7 +67,7 @@ import os; os.system('rm -rf /')
 - `exclude = .git,__pycache__,docs` — исключает служебные директории Git, кэш Python и папку с документацией из проверки линтером.
 
 ### 4.2. Ссылка на Pull Request
-- Ссылка: `[ВСТАВЬ_ССЫЛКУ_НА_ТВОЙ_PR_ПОСЛЕ_СОЗДАНИЯ]`
+- Ссылка: `(https://github.com/alkash9990/lab-onboarding-kurgaev/pull/11)`
 
 ### 4.3. Статус проверки (Checks)
 - Пайплайн `Linter Check` (GitHub Actions) выполнен успешно, все проверки `flake8` пройдены без ошибок (статус `Passed`).
