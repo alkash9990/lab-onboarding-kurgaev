@@ -24,7 +24,7 @@
 TCO и экосистема	0.10	5	\(0.10 \times 5 = \mathbf{0.50}\)	4	\(0.10 \times 4 = \mathbf{0.40}\)
 ИТОГОВАЯ ОЦЕНКА	1.00	—	4.70	—	3.70
 
-
+https://github.com/alkash9990/lab1-comprehensive-kurgaev/pull/3
 Расчёт и обоснование выбора
 
 • PostgreSQL: \(0.35 \cdot 5 + 0.25 \cdot 5 + 0.20 \cdot 4 + 0.10 \cdot 4 + 0.10 \cdot 5 = 1.75 + 1.25 + 0.80 + 0.40 + 0.50 = \mathbf{4.70}\)
